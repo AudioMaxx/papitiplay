@@ -3,7 +3,7 @@
 <!-- Questa pagina va pubblicata a un indirizzo web pubblico, da inserire in Play Console.
      Va aggiornata se l'app cambia (nuovi servizi, permessi, modulo dei suggerimenti, donazione). -->
 
-Ultimo aggiornamento / Last updated / Dernière mise à jour / Última actualización: 21/11/2026
+Ultimo aggiornamento / Last updated / Dernière mise à jour / Última actualización: 19/12/2026
 
 [Italiano](#it) · [English](#en) · [Français](#fr) · [Español](#es)
 
@@ -13,7 +13,7 @@ Ultimo aggiornamento / Last updated / Dernière mise à jour / Última actualiza
 
 ## Italiano
 
-PapitiPlay è una raccolta di minigiochi per bambini e ragazzi, sviluppata da un privato. Contatto: papitidev@max73.com
+PapitiPlay è una raccolta di minigiochi per bambini e ragazzi, sviluppata da un privato. Contatto: droidamax@gmail.com
 
 **In breve: l'app non raccoglie dati personali, non ha pubblicità, non usa strumenti di analisi o di tracciamento e funziona senza connessione a internet.**
 
@@ -23,7 +23,7 @@ PapitiPlay è una raccolta di minigiochi per bambini e ragazzi, sviluppata da un
 
 **Voce.** Le istruzioni parlate usano il motore di sintesi vocale già installato sul dispositivo.
 
-**Suggerimenti (facoltativi, nell'area adulti).** Un adulto può scrivere un messaggio allo sviluppatore. L'app non lo invia: apre nel browser un modulo di Google Moduli già compilato con il messaggio, un nome o soprannome facoltativo, la versione dell'app, la lingua e il tipo di dispositivo (sistema operativo, versione, telefono o tablet). Il messaggio parte solo se l'adulto tocca «Invia» nel modulo. Come ogni sito, Google riceve l'indirizzo IP e i dati tecnici del browser, secondo la propria informativa (policies.google.com/privacy). Lo sviluppatore vede solo le risposte al modulo, le usa solo per migliorare l'app e le cancella su richiesta scritta a papitidev@max73.com. Si consiglia di non scrivere dati personali nel messaggio.
+**Suggerimenti (facoltativi, nell'area adulti).** Un adulto può scrivere un messaggio allo sviluppatore. L'app non lo invia: apre nel browser un modulo di Google Moduli già compilato con il messaggio, un nome o soprannome facoltativo, la versione dell'app, la lingua e il tipo di dispositivo (sistema operativo, versione, telefono o tablet). Il messaggio parte solo se l'adulto tocca «Invia» nel modulo. Come ogni sito, Google riceve l'indirizzo IP e i dati tecnici del browser, secondo la propria informativa (policies.google.com/privacy). Lo sviluppatore vede solo le risposte al modulo, le usa solo per migliorare l'app e le cancella su richiesta scritta a droidamax@gmail.com. Si consiglia di non scrivere dati personali nel messaggio.
 
 **Donazione (facoltativa, nell'area adulti).** Il pulsante apre la pagina di PayPal nel browser. La donazione è gestita da PayPal secondo la propria informativa; lo sviluppatore riceve da PayPal solo i dati che PayPal mostra a chi riceve un pagamento (per esempio nome e indirizzo email di chi dona) e li usa solo per la gestione della donazione. La donazione non sblocca nulla nell'app.
 
@@ -37,7 +37,7 @@ PapitiPlay è una raccolta di minigiochi per bambini e ragazzi, sviluppata da un
 
 ## English
 
-PapitiPlay is a collection of mini-games for children and young people, developed by a private individual. Contact: papitidev@max73.com
+PapitiPlay is a collection of mini-games for children and young people, developed by a private individual. Contact: droidamax@gmail.com
 
 **In short: the app does not collect personal data, has no ads, uses no analytics or tracking tools and works without an internet connection.**
 
@@ -47,7 +47,7 @@ PapitiPlay is a collection of mini-games for children and young people, develope
 
 **Voice.** Spoken instructions use the text-to-speech engine already installed on the device.
 
-**Feedback (optional, in the adults area).** An adult can write a message to the developer. The app does not send it: it opens in the browser a Google Forms form, already filled in with the message, an optional name or nickname, the app version, the language and the type of device (operating system, version, phone or tablet). The message is sent only if the adult taps "Submit" in the form. As with any website, Google receives the IP address and technical browser data, under its own privacy policy (policies.google.com/privacy). The developer only sees the form responses, uses them only to improve the app and deletes them on written request to papitidev@max73.com. Please do not include personal data in the message.
+**Feedback (optional, in the adults area).** An adult can write a message to the developer. The app does not send it: it opens in the browser a Google Forms form, already filled in with the message, an optional name or nickname, the app version, the language and the type of device (operating system, version, phone or tablet). The message is sent only if the adult taps "Submit" in the form. As with any website, Google receives the IP address and technical browser data, under its own privacy policy (policies.google.com/privacy). The developer only sees the form responses, uses them only to improve the app and deletes them on written request to droidamax@gmail.com. Please do not include personal data in the message.
 
 **Donation (optional, in the adults area).** The button opens the PayPal page in the browser. The donation is handled by PayPal under its own privacy policy; the developer receives from PayPal only the data PayPal shows to the recipient of a payment (for example the donor's name and email address) and uses it only to manage the donation. Donating does not unlock anything in the app.
 
@@ -61,7 +61,7 @@ PapitiPlay is a collection of mini-games for children and young people, develope
 
 ## Français
 
-PapitiPlay est une collection de mini-jeux pour les enfants et les jeunes, développée par un particulier. Contact : papitidev@max73.com
+PapitiPlay est une collection de mini-jeux pour les enfants et les jeunes, développée par un particulier. Contact : droidamax@gmail.com
 
 **En bref : l'application ne collecte aucune donnée personnelle, n'a pas de publicité, n'utilise aucun outil d'analyse ou de suivi et fonctionne sans connexion internet.**
 
@@ -71,7 +71,7 @@ PapitiPlay est une collection de mini-jeux pour les enfants et les jeunes, déve
 
 **Voix.** Les instructions parlées utilisent le moteur de synthèse vocale déjà installé sur l'appareil.
 
-**Suggestions (facultatives, dans l'espace adultes).** Un adulte peut écrire un message au développeur. L'application ne l'envoie pas : elle ouvre dans le navigateur un formulaire Google Forms déjà rempli avec le message, un prénom ou surnom facultatif, la version de l'application, la langue et le type d'appareil (système, version, téléphone ou tablette). Le message n'est envoyé que si l'adulte touche « Envoyer » dans le formulaire. Comme pour tout site, Google reçoit l'adresse IP et des données techniques du navigateur, selon sa propre politique (policies.google.com/privacy). Le développeur ne voit que les réponses au formulaire, les utilise uniquement pour améliorer l'application et les supprime sur demande écrite à papitidev@max73.com. Il est conseillé de ne pas écrire de données personnelles dans le message.
+**Suggestions (facultatives, dans l'espace adultes).** Un adulte peut écrire un message au développeur. L'application ne l'envoie pas : elle ouvre dans le navigateur un formulaire Google Forms déjà rempli avec le message, un prénom ou surnom facultatif, la version de l'application, la langue et le type d'appareil (système, version, téléphone ou tablette). Le message n'est envoyé que si l'adulte touche « Envoyer » dans le formulaire. Comme pour tout site, Google reçoit l'adresse IP et des données techniques du navigateur, selon sa propre politique (policies.google.com/privacy). Le développeur ne voit que les réponses au formulaire, les utilise uniquement pour améliorer l'application et les supprime sur demande écrite à droidamax@gmail.com. Il est conseillé de ne pas écrire de données personnelles dans le message.
 
 **Don (facultatif, dans l'espace adultes).** Le bouton ouvre la page PayPal dans le navigateur. Le don est géré par PayPal selon sa propre politique ; le développeur reçoit de PayPal uniquement les données que PayPal montre au destinataire d'un paiement (par exemple le nom et l'adresse e-mail du donateur) et les utilise uniquement pour la gestion du don. Le don ne débloque rien dans l'application.
 
@@ -85,7 +85,7 @@ PapitiPlay est une collection de mini-jeux pour les enfants et les jeunes, déve
 
 ## Español
 
-PapitiPlay es una colección de minijuegos para niños y jóvenes, desarrollada por un particular. Contacto: papitidev@max73.com
+PapitiPlay es una colección de minijuegos para niños y jóvenes, desarrollada por un particular. Contacto: droidamax@gmail.com
 
 **En resumen: la app no recoge datos personales, no tiene publicidad, no usa herramientas de análisis ni de seguimiento y funciona sin conexión a internet.**
 
@@ -95,7 +95,7 @@ PapitiPlay es una colección de minijuegos para niños y jóvenes, desarrollada 
 
 **Voz.** Las instrucciones habladas usan el motor de síntesis de voz ya instalado en el dispositivo.
 
-**Sugerencias (opcionales, en la zona de adultos).** Un adulto puede escribir un mensaje al desarrollador. La app no lo envía: abre en el navegador un formulario de Google Forms ya rellenado con el mensaje, un nombre o apodo opcional, la versión de la app, el idioma y el tipo de dispositivo (sistema, versión, teléfono o tableta). El mensaje solo se envía si el adulto toca «Enviar» en el formulario. Como cualquier sitio web, Google recibe la dirección IP y datos técnicos del navegador, según su propia política (policies.google.com/privacy). El desarrollador solo ve las respuestas del formulario, las usa solo para mejorar la app y las borra a petición escrita a papitidev@max73.com. Se recomienda no escribir datos personales en el mensaje.
+**Sugerencias (opcionales, en la zona de adultos).** Un adulto puede escribir un mensaje al desarrollador. La app no lo envía: abre en el navegador un formulario de Google Forms ya rellenado con el mensaje, un nombre o apodo opcional, la versión de la app, el idioma y el tipo de dispositivo (sistema, versión, teléfono o tableta). El mensaje solo se envía si el adulto toca «Enviar» en el formulario. Como cualquier sitio web, Google recibe la dirección IP y datos técnicos del navegador, según su propia política (policies.google.com/privacy). El desarrollador solo ve las respuestas del formulario, las usa solo para mejorar la app y las borra a petición escrita a droidamax@gmail.com. Se recomienda no escribir datos personales en el mensaje.
 
 **Donación (opcional, en la zona de adultos).** El botón abre la página de PayPal en el navegador. La donación la gestiona PayPal según su propia política; el desarrollador recibe de PayPal solo los datos que PayPal muestra a quien recibe un pago (por ejemplo, el nombre y el correo electrónico de quien dona) y los usa solo para gestionar la donación. Donar no desbloquea nada en la app.
 
